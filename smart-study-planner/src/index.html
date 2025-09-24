@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Study Planner</h1>
+        <p>Manage your study goals and track your progress!</p>
+    </header>
+    <main>
+        <section id="goal-creation">
+            <h2>Create Study Goal</h2>
+            <form id="goal-form">
+                <input type="text" id="goal-input" placeholder="Enter your study goal" required>
+                <input type="date" id="goal-deadline" required>
+                <button type="submit">Add Goal</button>
+            </form>
+        </section>
+        <section id="goal-list">
+            <h2>Your Study Goals</h2>
+            <ul id="goals"></ul>
+        </section>
+        <section id="reminders">
+            <h2>Reminders</h2>
+            <ul id="reminder-list"></ul>
+        </section>
+        <section id="timeline">
+            <h2>Study Timeline</h2>
+            <div id="timeline-container"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="year"></span> Smart Study Planner - Stay organized, achieve your goals!</p>
+    </footer>
+    <script src="scripts/app.js"></script>
+</body>
+</html>
